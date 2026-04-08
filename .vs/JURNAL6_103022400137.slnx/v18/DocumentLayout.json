@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\JURNAL6_103022400137\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19A8B8C4-DAC6-9F6C-4F79-41EA48657AA3}|JURNAL6_103022400137\\JURNAL6_103022400137.csproj|d:\\jurnal6_103022400137\\jurnal6_103022400137\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A8B8C4-DAC6-9F6C-4F79-41EA48657AA3}|JURNAL6_103022400137\\JURNAL6_103022400137.csproj|solutionrelative:jurnal6_103022400137\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A8B8C4-DAC6-9F6C-4F79-41EA48657AA3}|JURNAL6_103022400137\\JURNAL6_103022400137.csproj|d:\\jurnal6_103022400137\\jurnal6_103022400137\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A8B8C4-DAC6-9F6C-4F79-41EA48657AA3}|JURNAL6_103022400137\\JURNAL6_103022400137.csproj|solutionrelative:jurnal6_103022400137\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SayaMusicTrack.cs",
+              "DocumentMoniker": "D:\\JURNAL6_103022400137\\JURNAL6_103022400137\\SayaMusicTrack.cs",
+              "RelativeDocumentMoniker": "JURNAL6_103022400137\\SayaMusicTrack.cs",
+              "ToolTip": "D:\\JURNAL6_103022400137\\JURNAL6_103022400137\\SayaMusicTrack.cs",
+              "RelativeToolTip": "JURNAL6_103022400137\\SayaMusicTrack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T23:50:26.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\JURNAL6_103022400137\\JURNAL6_103022400137\\Program.cs",
+              "RelativeDocumentMoniker": "JURNAL6_103022400137\\Program.cs",
+              "ToolTip": "D:\\JURNAL6_103022400137\\JURNAL6_103022400137\\Program.cs",
+              "RelativeToolTip": "JURNAL6_103022400137\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T23:45:04.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
